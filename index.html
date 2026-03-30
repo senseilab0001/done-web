@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Done Web App</title>
+  <meta name="theme-color" content="#101214">
+  <meta name="description" content="記録するのは、『今日やった』という事実だけ。">
+  <link rel="manifest" href="./manifest.webmanifest">
+  <link rel="apple-touch-icon" href="../assets/app-icon.png">
+  <link rel="stylesheet" href="./styles.css">
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <p class="eyebrow">Done Web</p>
+      <h1>記録するのは、<br>「今日やった」という事実だけ。</h1>
+      <p class="lead">
+        やった日は <span>Done</span> を押すだけ。<br>
+        記録した日だけが、静かに積み上がります。
+      </p>
+    </header>
+
+    <main class="stack">
+      <section class="card action-card">
+        <p id="statusLabel" class="section-label">今日を記録する</p>
+        <button id="doneButton" class="done-button" type="button">Done</button>
+        <div class="action-row">
+          <p id="momentumLabel" class="muted">今日の記録はまだありません。</p>
+          <button id="undoButton" class="text-button" type="button" hidden>取り消す</button>
+        </div>
+      </section>
+
+      <section class="metrics">
+        <article class="metric metric-primary">
+          <p class="metric-title">達成率</p>
+          <p id="completionRate" class="metric-value">0%</p>
+        </article>
+        <article class="metric">
+          <p class="metric-title">記録日数</p>
+          <p id="completedCount" class="metric-value">0日</p>
+        </article>
+        <article class="metric">
+          <p class="metric-title">連続日数</p>
+          <p id="currentStreak" class="metric-value">0日</p>
+        </article>
+      </section>
+
+      <section class="card">
+        <div class="section-header">
+          <h2>開始日</h2>
+          <label class="date-label" for="startDateInput">変更</label>
+        </div>
+        <p id="startDateLabel" class="headline">-</p>
+        <input id="startDateInput" class="date-input" type="date">
+        <div class="progress-rail">
+          <div id="progressBar" class="progress-fill"></div>
+        </div>
+        <p id="summaryLabel" class="muted">開始日から今日までを集計します。</p>
+        <p id="streakLabel" class="subtle">最長 0 日連続。</p>
+        <button id="resetButton" class="secondary-button" type="button">今日からやり直す</button>
+      </section>
+
+      <section class="card">
+        <div class="section-header calendar-header">
+          <h2>Calendar</h2>
+          <div class="month-nav">
+            <button id="prevMonthButton" class="nav-button" type="button" aria-label="前の月">‹</button>
+            <p id="monthLabel" class="month-label">-</p>
+            <button id="nextMonthButton" class="nav-button" type="button" aria-label="次の月">›</button>
+          </div>
+        </div>
+        <div id="calendarGrid" class="calendar-grid" aria-live="polite"></div>
+        <div class="legend">
+          <span><i class="legend-dot legend-done"></i>記録済み</span>
+          <span><i class="legend-dot legend-today"></i>今日</span>
+          <span><i class="legend-dot legend-empty"></i>未記録</span>
+        </div>
+      </section>
+
+      <section class="card install-card">
+        <h2>ホーム画面に追加</h2>
+        <p class="muted">
+          iPhone では Safari の共有メニューから「ホーム画面に追加」を選ぶと、
+          アプリのように開けます。
+        </p>
+      </section>
+    </main>
+  </div>
+
+  <script src="./app.js"></script>
+</body>
+</html>

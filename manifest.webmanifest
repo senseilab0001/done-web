@@ -1,0 +1,17 @@
+{
+  "name": "Done",
+  "short_name": "Done",
+  "description": "記録するのは、『今日やった』という事実だけ。",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#eef1f4",
+  "theme_color": "#101214",
+  "icons": [
+    {
+      "src": "../assets/app-icon.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}

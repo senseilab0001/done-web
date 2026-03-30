@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Done Support</title>
+  <style>
+    :root {
+      --bg-top: #1b1d20;
+      --bg-bottom: #090a0c;
+      --panel: rgba(255, 255, 255, 0.08);
+      --panel-line: rgba(255, 255, 255, 0.08);
+      --text: #f3f3f1;
+      --muted: #b9bcc0;
+      --soft: #91959a;
+      --link: #ffffff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Hiragino Sans", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at top, rgba(255, 255, 255, 0.05), transparent 30%),
+        linear-gradient(180deg, var(--bg-top), var(--bg-bottom));
+    }
+
+    main {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 28px 20px 72px;
+    }
+
+    .back {
+      display: inline-flex;
+      margin-bottom: 24px;
+      color: var(--soft);
+      text-decoration: none;
+      font-size: 14px;
+    }
+
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      margin-bottom: 28px;
+    }
+
+    .header img {
+      width: 56px;
+      height: 56px;
+      border-radius: 14px;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(34px, 6vw, 56px);
+      letter-spacing: -0.04em;
+      line-height: 0.96;
+    }
+
+    section {
+      margin-top: 18px;
+      padding: 24px;
+      border-radius: 28px;
+      border: 1px solid var(--panel-line);
+      background: var(--panel);
+      backdrop-filter: blur(16px);
+    }
+
+    h2 {
+      margin: 0 0 14px;
+      font-size: 20px;
+      letter-spacing: -0.03em;
+    }
+
+    h3 {
+      margin: 20px 0 8px;
+      font-size: 16px;
+      letter-spacing: -0.02em;
+    }
+
+    p, li {
+      color: var(--muted);
+      line-height: 1.85;
+      font-size: 15px;
+    }
+
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+
+    code, a {
+      color: var(--link);
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <a class="back" href="./index.html">Done</a>
+
+    <header class="header">
+      <img src="./assets/app-icon.png" alt="Done app icon">
+      <div>
+        <p>Support</p>
+        <h1>Done サポート</h1>
+      </div>
+    </header>
+
+    <section>
+      <h2>Done について</h2>
+      <p>
+        <code>Done</code> は、「今日やった」という事実だけを静かに残すためのシンプルな記録アプリです。
+        <code>Done</code> ボタンを押した日だけがカレンダーに残り、達成率や連続日数を確認できます。
+      </p>
+    </section>
+
+    <section>
+      <h2>主な使い方</h2>
+      <ul>
+        <li><code>Done</code> を押して今日を記録する</li>
+        <li>カレンダーで積み上がりを確認する</li>
+        <li><code>開始日</code> を変更して達成率の計算期間を調整する</li>
+        <li><code>今日からやり直す</code> で何度でも再開する</li>
+        <li>iPhone では Safari からホーム画面に追加して使う</li>
+      </ul>
+    </section>
+
+    <section>
+      <h2>よくある質問</h2>
+
+      <h3>記録はどこに保存されますか？</h3>
+      <p>現在の実装では、このアプリの記録は端末内に保存されます。</p>
+
+      <h3>アカウント登録は必要ですか？</h3>
+      <p>不要です。初回起動後すぐに使えます。</p>
+
+      <h3>データは同期されますか？</h3>
+      <p>現在の web 版では同期されません。同じブラウザと同じ端末の中に保存されます。</p>
+
+      <h3>アプリのように使えますか？</h3>
+      <p>iPhone では Safari の共有メニューから「ホーム画面に追加」を選ぶと、アプリのように開けます。</p>
+    </section>
+
+    <section>
+      <h2>お問い合わせ</h2>
+      <p>
+        公開前に、下記を実運用の連絡先へ置き換えてください。<br>
+        例: <a href="mailto:support@your-domain.com">support@your-domain.com</a>
+      </p>
+    </section>
+  </main>
+</body>
+</html>
